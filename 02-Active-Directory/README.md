@@ -200,3 +200,155 @@ The screenshot below demonstrates successful PowerShell verification of the empl
 ### Status
 
 **In Progress** — First employee account successfully created and verified. Additional employee provisioning exercises are planned.
+
+
+## Lab 5: Active Directory User Provisioning with PowerShell
+
+### Objective
+
+Practice creating, configuring, enabling, and verifying an Active Directory employee account using Windows PowerShell.
+
+### Lab Environment
+
+- **Operating System:** Windows Server 2022
+- **Domain Controller:** IAM-DC01
+- **Active Directory Domain:** novex.local
+- **Organizational Unit:** HR
+- **Tools:** Windows PowerShell and Active Directory PowerShell module
+
+### Employee Account
+
+This lab uses a fictional employee named Ethan Brooks.
+
+| Attribute | Value |
+|---|---|
+| Name | Ethan Brooks |
+| Username | ethan.brooks |
+| User Principal Name | ethan.brooks@novex.local |
+| Department | Human Resources |
+| Job Title | HR Coordinator |
+| Organizational Unit | HR |
+| Account Status | Enabled |
+
+### Step 1: Create the Employee Account
+
+I created Ethan Brooks's account using PowerShell:
+
+```powershell
+New-ADUser -Name "Ethan Brooks" -SamAccountName "ethan.brooks" -Path "OU=HR,OU=Novex,DC=novex,DC=local"
+```
+
+The account was initially disabled.
+
+### Step 2: Configure Employee Attributes
+
+I updated Ethan's department and job title:
+
+```powershell
+Set-ADUser -Identity "ethan.brooks" -Department "Human Resources"
+Set-ADUser -Identity "ethan.brooks" -Title "HR Coordinator"
+```
+
+### Step 3: Configure the Account Password
+
+I securely entered a temporary password:
+
+```powershell
+$password = Read-Host "Enter Ethan's temporary password" -AsSecureString
+```
+
+I then assigned it to Ethan's account:
+
+```powershell
+Set-ADAccountPassword -Identity "ethan.brooks" -NewPassword $password -Reset
+```
+
+I configured the account to require a password change at the next sign-in:
+
+```powershell
+Set-ADUser -Identity "ethan.brooks" -ChangePasswordAtLogon $true
+```
+
+**Security note:** No passwords are stored in this repository.
+
+### Step 4: Enable the Account
+
+After configuring the temporary password, I enabled Ethan's account:
+
+```powershell
+Enable-ADAccount -Identity "ethan.brooks"
+```
+
+### Step 5: Configure the User Principal Name
+
+I configured Ethan's UPN:
+
+```powershell
+Set-ADUser -Identity "ethan.brooks" -UserPrincipalName "ethan.brooks@novex.local"
+```
+
+### Step 6: Verify Account Information
+
+I retrieved and verified the employee's account information:
+
+```powershell
+Get-ADUser -Identity "ethan.brooks" -Properties Department,Title | Select-Object Name,SamAccountName,UserPrincipalName,Department,Title,Enabled | Format-List
+```
+
+The results confirmed:
+
+- Correct employee name and username.
+- Correct UPN.
+- Correct department and job title.
+- Account enabled successfully.
+
+### Troubleshooting: Incorrect PowerShell Parameter
+
+While learning PowerShell, I encountered an error when attempting to retrieve Ethan's UPN.
+
+**Incorrect command:**
+
+```powershell
+Get-ADUser -Identity "ethan.brooks" -UserPrincipalName
+```
+
+PowerShell reported that the parameter could not be found.
+
+**Corrected command:**
+
+```powershell
+Get-ADUser -Identity "ethan.brooks" -Properties UserPrincipalName
+```
+
+The corrected command successfully retrieved the UPN.
+
+**What I learned:**
+
+- `Get-ADUser` retrieves Active Directory account information.
+- `Set-ADUser` modifies existing account attributes.
+- `-Properties` retrieves additional attributes.
+- PowerShell error messages help identify incorrect command syntax.
+- Every account change should be followed by verification.
+
+### Lab Evidence
+
+The screenshot below demonstrates the troubleshooting process and final account verification.
+
+![Ethan Brooks PowerShell Verification](Lab5-Ethan-Brooks-PowerShell-Verification.png)
+
+### Skills Demonstrated
+
+- Active Directory user provisioning
+- PowerShell account administration
+- Identity attribute management
+- Password reset procedures
+- Account activation
+- User Principal Name configuration
+- PowerShell troubleshooting
+- Account verification and documentation
+
+### Lab Outcome
+
+Successfully configured and verified a fictional employee account in the Novex Active Directory environment using PowerShell.
+
+This exercise strengthened my understanding of the identity lifecycle and the importance of troubleshooting, verification, and accurate documentation.
