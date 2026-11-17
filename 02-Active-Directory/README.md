@@ -109,3 +109,94 @@ The screenshot below demonstrates the completed Novex Active Directory Organizat
 ### Status
 
 Completed - All five departmental Organizational Units successfully created and verified.
+
+
+
+---
+
+## Lab 5: Active Directory User Provisioning
+
+### Objective
+
+Create a fictional employee account in Active Directory, configure identity attributes, and verify the account using Windows PowerShell.
+
+### Employee Information
+
+| Attribute | Value |
+|---|---|
+| Employee Name | Olivia Carter |
+| Username | `olivia.carter` |
+| Department | Human Resources |
+| Job Title | HR Specialist |
+| Domain | `novex.local` |
+| Organizational Unit | HR |
+| Account Status | Enabled |
+
+### Implementation Steps
+
+1. Opened Active Directory Users and Computers.
+2. Navigated to `Novex → HR`.
+3. Created the fictional employee account Olivia Carter.
+4. Configured initial password settings.
+5. Added department, job title, office, and description attributes.
+6. Imported the Active Directory PowerShell module.
+7. Verified the account using `Get-ADUser`.
+8. Confirmed the account was enabled and located in the correct OU.
+
+### PowerShell Commands Used
+
+**Import the Active Directory module:**
+
+```powershell
+Import-Module ActiveDirectory
+```
+
+**Retrieve the employee account:**
+
+```powershell
+Get-ADUser -Identity "olivia.carter"
+```
+
+**Verify employee attributes:**
+
+```powershell
+Get-ADUser -Identity "olivia.carter" -Properties Department,Title,Office,Description |
+Select-Object Name,SamAccountName,Department,Title,Office,Description,Enabled
+```
+
+**Verify account status and OU placement:**
+
+```powershell
+Get-ADUser -Identity "olivia.carter" |
+Select-Object Name,SamAccountName,Enabled,DistinguishedName |
+Format-List
+```
+
+### Verification Results
+
+The PowerShell commands confirmed that:
+
+- Olivia Carter's account exists in Active Directory.
+- Her department is Human Resources.
+- Her job title is HR Specialist.
+- Her account is enabled.
+- Her account is located in `OU=HR,OU=Novex,DC=novex,DC=local`.
+
+### Screenshot Evidence
+
+The screenshot below demonstrates successful PowerShell verification of the employee account.
+
+![Novex First Employee PowerShell Verification](novex-first-user-powershell-verification.png.png)
+
+### IAM Skills Demonstrated
+
+- Active Directory user provisioning
+- Identity attribute management
+- PowerShell account verification
+- Account status verification
+- Organizational Unit management
+- Identity lifecycle management fundamentals
+
+### Status
+
+**In Progress** — First employee account successfully created and verified. Additional employee provisioning exercises are planned.
