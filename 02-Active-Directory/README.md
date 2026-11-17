@@ -44,7 +44,11 @@ Confirmed that `novex.local` was accessible and displayed the default Active Dir
 
 ## Screenshot Evidence
 
-Screenshot of the Active Directory domain will be added next.
+### Active Directory Domain Verification
+
+The screenshot below shows the Novex Active Directory domain (`novex.local`) and its default containers.
+
+![Novex Active Directory Domain Verification](novex-domain-verification.png.png)
 
 ## IAM Skills Demonstrated
 
