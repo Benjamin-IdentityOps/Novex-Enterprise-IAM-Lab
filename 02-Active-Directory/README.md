@@ -352,3 +352,189 @@ The screenshot below demonstrates the troubleshooting process and final account 
 Successfully configured and verified a fictional employee account in the Novex Active Directory environment using PowerShell.
 
 This exercise strengthened my understanding of the identity lifecycle and the importance of troubleshooting, verification, and accurate documentation.
+
+
+# Novex Enterprise IAM Lab
+## Active Directory Identity Provisioning and User Management
+
+### Project Overview
+
+This project demonstrates the implementation of an enterprise-style Active Directory environment for Novex Corporation, a fictional organization.
+
+The objective was to gain hands-on experience with Identity and Access Management (IAM), including user provisioning, Organizational Unit (OU) management, identity attributes, PowerShell-assisted automation, and account verification.
+
+The lab contains **52 fictional employee accounts organized across five departments**.
+
+---
+
+## Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Operating System | Windows Server 2022 |
+| Virtualization Platform | VMware Workstation Pro |
+| Domain Controller | IAM-DC01 |
+| Active Directory Domain | novex.local |
+| Parent Organizational Unit | Novex |
+| Management Tools | Active Directory Users and Computers (ADUC), PowerShell |
+
+---
+
+## Organizational Unit Structure
+
+The Active Directory environment contains five departmental Organizational Units under the parent `Novex` OU.
+
+```text
+novex.local
+│
+└── Novex
+    ├── HR
+    ├── Finance
+    ├── IT
+    ├── Sales
+    └── Operations
+```
+
+### Employee Distribution
+
+| Department | Employee Accounts |
+|---|---:|
+| Human Resources (HR) | 12 |
+| Finance | 10 |
+| Information Technology (IT) | 10 |
+| Sales | 10 |
+| Operations | 10 |
+| **Total** | **52** |
+
+The environment contains 50 fictional employee accounts from a CSV dataset and two additional accounts created during earlier lab exercises.
+
+---
+
+## Implementation Summary
+
+During this exercise, I:
+
+1. Configured five departmental Organizational Units within Active Directory.
+2. Prepared a fictional employee dataset containing names, usernames, email addresses, departments, and job titles.
+3. Practiced manual Active Directory account creation using Active Directory Users and Computers (ADUC).
+4. Used PowerShell-assisted bulk provisioning to create fictional employee accounts from a CSV dataset.
+5. Organized 52 fictional employee accounts into their respective departmental Organizational Units.
+6. Verified the total number of accounts using PowerShell.
+7. Used Active Directory Users and Computers to inspect and verify employee accounts and departmental structure.
+
+---
+
+## Automation Experience
+
+PowerShell was used to assist with bulk user provisioning and account verification.
+
+The provisioning process involved working with a CSV dataset containing fictional employee information.
+
+This exercise provided introductory exposure to IAM automation, including:
+
+- Understanding CSV-based user provisioning.
+- Working with Active Directory PowerShell commands.
+- Verifying account creation.
+- Reviewing user accounts within Active Directory.
+
+Further PowerShell scripting practice and development will be covered in future lab exercises.
+
+---
+
+## IAM Concepts Practiced
+
+### 1. Identity Provisioning
+
+Practiced creating employee identities within a centralized Active Directory environment.
+
+### 2. Organizational Unit Management
+
+Organized employee accounts into departmental OUs to support directory administration.
+
+### 3. Identity Attributes
+
+Worked with employee information such as usernames, email addresses, departments, and job titles.
+
+### 4. Account Lifecycle Management
+
+Explored the importance of account status, including enabled and disabled user accounts.
+
+### 5. Identity Verification
+
+Verified that employee accounts were created and organized into the appropriate departmental OUs.
+
+---
+
+## Lab Evidence — Active Directory Screenshots
+
+The following screenshots demonstrate the organizational structure and fictional employee accounts configured in the Novex Active Directory environment.
+
+### 1. Human Resources (HR)
+
+The HR Organizational Unit contains 12 fictional employee accounts.
+
+![HR Organizational Unit](screenshots/01-HR-OU-Users.png.png)
+
+### 2. Finance
+
+The Finance Organizational Unit contains 10 fictional employee accounts.
+
+![Finance Organizational Unit](screenshots/02-Finance-OU-Users.png)
+
+### 3. Information Technology (IT)
+
+The IT Organizational Unit contains 10 fictional employee accounts.
+
+![IT Organizational Unit](screenshots/03-IT-OU-Users.png)
+
+### 4. Sales
+
+The Sales Organizational Unit contains 10 fictional employee accounts.
+
+![Sales Organizational Unit](screenshots/04-Sales-OU-Users.png)
+
+### 5. Operations
+
+The Operations Organizational Unit contains 10 fictional employee accounts.
+
+![Operations Organizational Unit](screenshots/05-Operations-OU-Users.png)
+
+---
+
+## Security Considerations
+
+All employee accounts and identity information in this project are fictional.
+
+The bulk-provisioned accounts were created in a disabled state until needed for future lab exercises.
+
+No passwords, authentication secrets, or sensitive personal information are included in this documentation.
+
+---
+
+## Key Takeaways
+
+Through this project, I gained practical experience with:
+
+- Configuring an Active Directory organizational structure.
+- Managing fictional employee identities.
+- Understanding departmental identity organization.
+- Using PowerShell-assisted bulk provisioning.
+- Verifying user accounts.
+- Documenting technical work using GitHub.
+
+This project helped establish a foundation for understanding enterprise Identity and Access Management.
+
+---
+
+## Next Phase — Security Groups and RBAC
+
+The next phase of the Novex Enterprise IAM Lab will focus on:
+
+1. Creating Active Directory security groups.
+2. Understanding security group scopes and types.
+3. Assigning fictional employees to departmental groups.
+4. Implementing Role-Based Access Control (RBAC).
+5. Applying the principle of least privilege.
+6. Documenting access management configurations in GitHub.
+
+**Project Status:** Active Directory organizational structure and user provisioning completed. Security group configuration and RBAC exercises are planned next.
