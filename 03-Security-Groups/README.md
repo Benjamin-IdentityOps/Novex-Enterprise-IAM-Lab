@@ -36,6 +36,31 @@ All employee accounts are fictional and used for educational purposes.
 
 Security group membership has been configured and verified. Resource permissions have not yet been assigned.
 
+
+
 ### Lab Evidence
 
-Screenshots of all five departmental security groups will be added to this section.
+The following screenshots document the verified membership of five departmental Global Security Groups in Active Directory.
+
+#### 1. Human Resources — 12 Members
+![HR Security Group Membership](screenshots/01-HR-Security-Group-Members.png)
+
+#### 2. Finance — 10 Members
+![Finance Security Group Membership](screenshots/02-Finance-Security-Group-Members.png)
+
+#### 3. Information Technology — 10 Members
+![IT Security Group Membership](screenshots/03-IT-Security-Group-Members.png)
+
+#### 4. Sales — 10 Members
+![Sales Security Group Membership](screenshots/04-Sales-Security-Group-Members.png)
+
+#### 5. Operations — 10 Members
+![Operations Security Group Membership](screenshots/05-Operations-Security-Group-Members.png)
+
+### Verification Summary
+
+- Total security groups created: 5
+- Total group memberships verified: 52
+- Group scope: Global
+- Group type: Security
+- Resource permissions: Not yet configured
