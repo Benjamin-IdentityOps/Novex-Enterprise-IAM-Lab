@@ -37,3 +37,7 @@ and the static IPv4 address was confirmed as
 ## Status
 
 Completed
+
+## Learning Context
+
+Completed with step-by-step guidance in an isolated lab. No infrastructure screenshots are currently included in this section.

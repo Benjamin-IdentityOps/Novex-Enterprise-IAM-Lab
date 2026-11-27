@@ -11,3 +11,5 @@ The screenshots demonstrate the organization of 52 fictional employee accounts a
 - Operations
 
 All employee identities are fictional and used for educational purposes.
+
+This folder also contains domain verification, OU structure and individual account verification evidence from earlier exercises.

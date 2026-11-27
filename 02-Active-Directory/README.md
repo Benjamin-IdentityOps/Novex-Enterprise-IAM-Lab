@@ -1,4 +1,8 @@
-# Lab 02 — Active Directory Domain Services
+# Active Directory — Domain Deployment, OUs and Provisioning
+
+These exercises were completed with step-by-step guidance. Commands below document guided practice, not independently authored automation.
+
+## Lab 02 — Active Directory Domain Services
 
 ## Objective
 
@@ -48,9 +52,9 @@ Confirmed that `novex.local` was accessible and displayed the default Active Dir
 
 The screenshot below shows the Novex Active Directory domain (`novex.local`) and its default containers.
 
-![Novex Active Directory Domain Verification](novex-domain-verification.png.png)
+![Novex Active Directory Domain Verification](screenshots/novex-domain-verification.png)
 
-## IAM Skills Demonstrated
+## IAM Skills Practiced
 
 - Active Directory installation
 - Domain controller deployment
@@ -96,9 +100,9 @@ All five departmental OUs are located inside the Novex parent OU.
 
 The screenshot below demonstrates the completed Novex Active Directory Organizational Unit structure.
 
-![Novex Organizational Unit Structure](novex-ou-structure.png.png)
+![Novex Organizational Unit Structure](screenshots/novex-ou-structure.png)
 
-### IAM Skills Demonstrated
+### IAM Skills Practiced
 
 - Active Directory administration
 - Organizational Unit design
@@ -186,9 +190,9 @@ The PowerShell commands confirmed that:
 
 The screenshot below demonstrates successful PowerShell verification of the employee account.
 
-![Novex First Employee PowerShell Verification](novex-first-user-powershell-verification.png.png)
+![Novex First Employee PowerShell Verification](screenshots/novex-first-user-powershell-verification.png)
 
-### IAM Skills Demonstrated
+### IAM Skills Practiced
 
 - Active Directory user provisioning
 - Identity attribute management
@@ -199,10 +203,10 @@ The screenshot below demonstrates successful PowerShell verification of the empl
 
 ### Status
 
-**In Progress** — First employee account successfully created and verified. Additional employee provisioning exercises are planned.
+**Completed** — First employee account created and verified; subsequent provisioning is documented below.
 
 
-## Lab 5: Active Directory User Provisioning with PowerShell
+## Lab 5 — Individual User Provisioning with PowerShell
 
 ### Objective
 
@@ -269,7 +273,7 @@ I configured the account to require a password change at the next sign-in:
 Set-ADUser -Identity "ethan.brooks" -ChangePasswordAtLogon $true
 ```
 
-**Security note:** No passwords are stored in this repository.
+**Security note:** Passwords must not be stored in the repository.
 
 ### Step 4: Enable the Account
 
@@ -334,9 +338,9 @@ The corrected command successfully retrieved the UPN.
 
 The screenshot below demonstrates the troubleshooting process and final account verification.
 
-![Ethan Brooks PowerShell Verification](Lab5-Ethan-Brooks-PowerShell-Verification.png)
+![Ethan Brooks PowerShell Verification](screenshots/Lab5-Ethan-Brooks-PowerShell-Verification.png)
 
-### Skills Demonstrated
+### Skills Practiced
 
 - Active Directory user provisioning
 - PowerShell account administration
@@ -354,8 +358,7 @@ Successfully configured and verified a fictional employee account in the Novex A
 This exercise strengthened my understanding of the identity lifecycle and the importance of troubleshooting, verification, and accurate documentation.
 
 
-# Novex Enterprise IAM Lab
-## Active Directory Identity Provisioning and User Management
+## Lab 5 — Bulk Identity Provisioning and User Management
 
 ### Project Overview
 
@@ -473,7 +476,7 @@ The following screenshots demonstrate the organizational structure and fictional
 
 The HR Organizational Unit contains 12 fictional employee accounts.
 
-![HR Organizational Unit](screenshots/01-HR-OU-Users.png.png)
+![HR Organizational Unit](screenshots/01-HR-OU-Users.png)
 
 ### 2. Finance
 
@@ -507,7 +510,7 @@ All employee accounts and identity information in this project are fictional.
 
 The bulk-provisioned accounts were created in a disabled state until needed for future lab exercises.
 
-No passwords, authentication secrets, or sensitive personal information are included in this documentation.
+Passwords and authentication secrets must not be included in documentation; review screenshots before public release.
 
 ---
 
@@ -526,15 +529,8 @@ This project helped establish a foundation for understanding enterprise Identity
 
 ---
 
-## Next Phase — Security Groups and RBAC
+## Next Phase
 
-The next phase of the Novex Enterprise IAM Lab will focus on:
+[Lab 6 — Security Groups](../03-Security-Groups/README.md) and [Lab 7 — Access Control](../04-Access-Control/README.md) have since been completed. Formal RBAC design and independent scripting remain future learning objectives.
 
-1. Creating Active Directory security groups.
-2. Understanding security group scopes and types.
-3. Assigning fictional employees to departmental groups.
-4. Implementing Role-Based Access Control (RBAC).
-5. Applying the principle of least privilege.
-6. Documenting access management configurations in GitHub.
-
-**Project Status:** Active Directory organizational structure and user provisioning completed. Security group configuration and RBAC exercises are planned next.
+**Status:** Departmental OUs and 52 fictional accounts provisioned and verified.

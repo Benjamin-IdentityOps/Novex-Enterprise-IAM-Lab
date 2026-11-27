@@ -1,60 +1,65 @@
-
 # Novex Enterprise IAM Lab
 
-## 🛡️ Project Overview
+## Project Overview
 
-This project documents the design, deployment, and configuration of an enterprise Identity and Access Management (IAM) lab for a fictional organization called **Novex**.
+A hands-on, guided Identity and Access Management (IAM) learning portfolio for a fictional organization, Novex. The lab simulates foundational IAM analyst and engineer tasks in an isolated Active Directory environment. Exercises were completed with step-by-step guidance; independent scripting and troubleshooting remain development goals.
 
-The environment is designed to simulate real-world identity administration tasks commonly performed by IAM Analysts and IAM Engineers.
+## Project Objectives
 
-## 🎯 Project Objectives
+- Build and administer an Active Directory domain.
+- Provision and verify fictional identities and departmental security groups.
+- Apply least privilege through group-based resource permissions.
+- Validate authentication and authorization with positive and negative tests.
+- Develop independent PowerShell, identity lifecycle and formal RBAC skills in future exercises.
 
-- Deploy Windows Server 2022 and Active Directory Domain Services.
-- Configure a domain controller and DNS services.
-- Design Organizational Units (OUs) for five departments.
-- Provision and manage 50 fictional employee identities.
-- Implement security groups and role-based access control (RBAC).
-- Practice identity lifecycle management.
-- Automate IAM administration tasks using PowerShell.
-
-## 🖥️ Lab Environment
+## Lab Environment
 
 | Component | Configuration |
 |---|---|
 | Virtualization | VMware Workstation Pro |
-| Server OS | Windows Server 2022 |
-| Server Name | IAM-DC01 |
-| Active Directory Domain | novex.local |
-| Domain Controller IP | 192.168.185.10 |
-| Network | VMware VMnet1 (Host-only) |
-| Organization | Novex (Fictional) |
+| Domain controller | IAM-DC01, Windows Server 2022 |
+| Domain | novex.local |
+| Domain controller IP | 192.168.185.10 |
+| Lab network | VMnet1 (Host-only) |
+| Domain client | IAM-CLIENT01, Windows 10 Pro |
+| Organization | Novex (fictional) |
 
-## ✅ Completed Milestones
+## Completed Milestones and Lab Navigation
 
-- Installed Windows Server 2022.
-- Configured VMware Workstation Pro.
-- Configured host-only networking.
-- Assigned a static IP address.
-- Installed Active Directory Domain Services.
-- Promoted IAM-DC01 to a domain controller.
-- Created the novex.local Active Directory forest.
+Folder numbers identify portfolio sections; lesson numbers identify the original learning sequence.
 
-## 🔄 Upcoming Labs
+| Section | Lessons | Status |
+|---|---|---|
+| [Infrastructure setup](01-Infrastructure-Setup/README.md) | Lab 01 | Complete |
+| [Active Directory](02-Active-Directory/README.md) | Domain deployment, Labs 4–5 | Complete |
+| [Security groups](03-Security-Groups/README.md) | Lab 6 | Complete |
+| [Access control](04-Access-Control/README.md) | Lab 7 | Authorization tests passed |
 
-- Verify Active Directory functionality.
-- Create departmental Organizational Units.
-- Provision 50 fictional employee accounts.
-- Configure security groups.
-- Implement role-based access control.
-- Automate user provisioning with PowerShell.
-- Document identity lifecycle management.
+## Identity and Access Summary
 
-## 📚 Skills Demonstrated
+| Department | Accounts | Global security group |
+|---|---:|---|
+| HR | 12 | GG_HR_Employees |
+| Finance | 10 | GG_Finance_Employees |
+| IT | 10 | GG_IT_Employees |
+| Sales | 10 | GG_Sales_Employees |
+| Operations | 10 | GG_Operations_Employees |
+| **Total** | **52** | **5 groups** |
 
-Active Directory • Windows Server Administration • IAM Fundamentals • Identity Provisioning • Access Management • RBAC • PowerShell
+The 52 accounts include 50 bulk-provisioned fictional identities and two earlier accounts. Bulk accounts were initially disabled; selected test identities were enabled as needed.
 
-## 📌 Project Status
+Lab 7 configured NTFS and SMB permissions for the HR share. The HR test identity successfully accessed and modified files; the authenticated Finance test identity was denied access. This is a foundation for RBAC, not a complete enterprise RBAC implementation.
 
-**In Progress — Building and documenting the Novex IAM environment.**
+## Skills Practiced
 
-All identities and organizational information used in this lab are fictional.
+Active Directory administration, identity provisioning, security groups, account verification, PowerShell-assisted administration, least privilege, resource permissions, authorization testing and technical documentation.
+
+## Upcoming Labs and Open Issues
+
+- Investigate intermittent DNS and domain connectivity symptoms; root cause remains open.
+- Practice independent PowerShell scripting and troubleshooting.
+- Expand identity lifecycle exercises and formal RBAC design.
+
+## Project Status
+
+In progress — documented through Lab 7. All employee identities are fictional. The Windows 10 client is a lab-only system; standard support has ended. Review evidence for sensitive information before public release.
