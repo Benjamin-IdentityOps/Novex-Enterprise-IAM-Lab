@@ -34,7 +34,7 @@ This lab documents the creation and management of five departmental Global Secur
 
 All employee accounts are fictional and used for educational purposes.
 
-Security group membership has been configured and verified. Resource permissions have not yet been assigned.
+Security group membership has been configured and verified. Resource permissions were outside Lab 6 scope; the HR resource was configured in [Lab 7](../04-Access-Control/README.md).
 
 
 
@@ -63,4 +63,8 @@ The following screenshots document the verified membership of five departmental 
 - Total group memberships verified: 52
 - Group scope: Global
 - Group type: Security
-- Resource permissions: Not yet configured
+- Resource permissions: Outside Lab 6 scope; see Lab 7
+
+## Learning Context
+
+Group creation and membership verification were completed with step-by-step guidance. Membership alone does not grant resource access.

@@ -6,9 +6,7 @@ This lab demonstrates the implementation and validation of
 group-based resource access control within the Novex
 Enterprise IAM Lab.
 
-The objective was to ensure that authorized HR employees
-could access departmental resources while unauthorized
-Finance employees were prevented from accessing them.
+The objective was to configure HR group access and validate it using one HR and one Finance test identity.
 
 ## Lab Objectives
 
@@ -39,23 +37,18 @@ Finance employees were prevented from accessing them.
 
 ## Access Control Architecture
 
-    Active Directory (novex.local)
-                 |
-        Departmental Security Groups
-                 |
-        +--------+---------+
-        |                  |
-    HR Employees     Finance Employees
-        |                  |
-    GG_HR_Employees  GG_Finance_Employees
-        |                  |
-        +--------+---------+
-                 |
-          HR Shared Folder
-                 |
-        +--------+---------+
-        |                  |
-    Access Granted     Access Denied
+ ```text
+IAM-CLIENT01 (domain-joined)
+  |
+  +-- Olivia Carter -> GG_HR_Employees ------+
+  |                                          |
+  +-- James Bryant -> GG_Finance_Employees --+
+                                             |
+                              SMB share + NTFS ACL
+                                   IAM-DC01 / HR
+                              HR: Modify via SMB
+                              Finance test: denied
+```
 
 ## Protected Resource
 
@@ -187,6 +180,8 @@ The intermittent DNS issue remains unresolved, although
 it did not prevent successful completion of the
 authorization tests.
 
+The client NAT adapter was disabled for isolated testing. Windows 10 is used only for this lab; standard support has ended. No secure-channel repair was performed; later checks succeeded without a configuration change.
+
 ## Diagnostic Tools and Commands
 
 - Active Directory Users and Computers
@@ -209,7 +204,7 @@ Commands used during verification:
 - `Test-ComputerSecureChannel`
 - `Get-ADGroup`
 
-## IAM and Security Concepts Demonstrated
+## IAM and Security Concepts Practiced
 
 - Authentication and authorization
 - Principle of least privilege
@@ -251,7 +246,7 @@ Commands used during verification:
 
 ![Finance Negative Access Test](screenshots/05-Finance-Negative-Access-Test.png)
 
-## Skills Demonstrated
+## Skills Practiced
 
 - Active Directory administration
 - Identity and access management
@@ -269,9 +264,7 @@ Commands used during verification:
 This lab successfully demonstrated group-based access
 control within an Active Directory environment.
 
-Authorized HR employees were granted the required
-resource permissions, while the unauthorized Finance
-test identity was denied access.
+The HR test identity successfully exercised the required resource permissions, while the authenticated Finance test identity was denied access.
 
 The implementation demonstrates practical application
 of least privilege, departmental access segregation,
