@@ -55,46 +55,26 @@ The guided recovery exercise verified that a copied DC02 VM boots and that Activ
 
 ## Lab screenshot gallery
 
-All 19 screenshots from the documented labs are grouped below. The access tests show the original Lab 7 results.
+Expand a section to view its screenshots.
 
-<details open>
+<details>
 <summary>Active Directory and user provisioning (9 screenshots)</summary>
-
-The domain and OU screenshots show the directory structure. PowerShell output verifies individual accounts, and the five departmental views show where users were placed.
-
-**Novex Active Directory Domain Verification**
 
 ![Novex Active Directory Domain Verification](02-Active-Directory/novex-domain-verification.png.png)
 
-**Novex Organizational Unit Structure**
-
 ![Novex Organizational Unit Structure](02-Active-Directory/novex-ou-structure.png.png)
-
-**Novex First Employee PowerShell Verification**
 
 ![Novex First Employee PowerShell Verification](02-Active-Directory/novex-first-user-powershell-verification.png.png)
 
-**Ethan Brooks PowerShell Verification**
-
 ![Ethan Brooks PowerShell Verification](02-Active-Directory/Lab5-Ethan-Brooks-PowerShell-Verification.png)
-
-**HR Organizational Unit**
 
 ![HR Organizational Unit](02-Active-Directory/screenshots/01-HR-OU-Users.png.png)
 
-**Finance Organizational Unit**
-
 ![Finance Organizational Unit](02-Active-Directory/screenshots/02-Finance-OU-Users.png)
-
-**IT Organizational Unit**
 
 ![IT Organizational Unit](02-Active-Directory/screenshots/03-IT-OU-Users.png)
 
-**Sales Organizational Unit**
-
 ![Sales Organizational Unit](02-Active-Directory/screenshots/04-Sales-OU-Users.png)
-
-**Operations Organizational Unit**
 
 ![Operations Organizational Unit](02-Active-Directory/screenshots/05-Operations-OU-Users.png)
 
@@ -103,25 +83,13 @@ The domain and OU screenshots show the directory structure. PowerShell output ve
 <details>
 <summary>Departmental security groups (5 screenshots)</summary>
 
-The group membership views show how users were assigned to department groups. Lab 6 records 12 HR memberships and 10 in each of the other four groups.
-
-**HR Security Group Membership**
-
 ![HR Security Group Membership](03-Security-Groups/screenshots/01-HR-Security-Group-Members.png)
-
-**Finance Security Group Membership**
 
 ![Finance Security Group Membership](03-Security-Groups/screenshots/02-Finance-Security-Group-Members.png)
 
-**IT Security Group Membership**
-
 ![IT Security Group Membership](03-Security-Groups/screenshots/03-IT-Security-Group-Members.png)
 
-**Sales Security Group Membership**
-
 ![Sales Security Group Membership](03-Security-Groups/screenshots/04-Sales-Security-Group-Members.png)
-
-**Operations Security Group Membership**
 
 ![Operations Security Group Membership](03-Security-Groups/screenshots/05-Operations-Security-Group-Members.png)
 
@@ -130,25 +98,13 @@ The group membership views show how users were assigned to department groups. La
 <details>
 <summary>NTFS, SMB, and authorization tests (5 screenshots)</summary>
 
-The permissions screens show the NTFS and SMB settings used in Lab 7. The final two screenshots show the HR test user succeeding and the Finance test user being denied.
-
-**HR NTFS Permissions**
-
 ![HR NTFS Permissions](04-Access-Control/screenshots/01-HR-NTFS-Permissions.png)
-
-**HR Share Permissions**
 
 ![HR Share Permissions](04-Access-Control/screenshots/02-HR-Share-Permissions.png)
 
-**Administrator Share Permissions**
-
 ![Administrator Share Permissions](04-Access-Control/screenshots/03-HR-Admin-Share-Permissions.png)
 
-**HR Positive Access Test**
-
 ![HR Positive Access Test](04-Access-Control/screenshots/04-HR-Positive-Access-Test.png)
-
-**Finance Negative Access Test**
 
 ![Finance Negative Access Test](04-Access-Control/screenshots/05-Finance-Negative-Access-Test.png)
 
