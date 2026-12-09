@@ -1,15 +1,31 @@
 # Novex Enterprise IAM Lab
 
-This Windows Server 2022 lab models identity administration for Novex, a fictional company. I built the `novex.local` Active Directory domain, organized **52 fictional employee accounts across five departments**, and tested whether group membership enforced access to a protected HR share.
+Hands-on Active Directory and access management training in a Windows Server 2022 lab for a fictional company.
 
-## What I built and verified
+[Browse the lab directory](#lab-directory) · [View all 19 screenshots](#lab-screenshot-gallery)
 
-| IAM task | Approach and result |
+## Case study: Protecting the HR file share
+
+I configured NTFS and SMB permissions to give HR employees access to their department’s share. I tested the policy using two lab accounts to verify that authorized access worked and cross-department access was blocked.
+
+| Test account | Expected access | Observed result |
+| --- | --- | --- |
+| HR employee | Create, edit, and delete files in the HR share | All three actions succeeded |
+| Finance employee | Deny access to the HR share | Windows denied access |
+
+| HR employee: access allowed | Finance employee: access denied |
 | --- | --- |
-| **Provision and organize identities** | Created departmental organizational units for HR, Finance, IT, Sales, and Operations. Used PowerShell to verify the domain and individual account attributes. [Active Directory and provisioning](02-Active-Directory/README.md) |
-| **Manage access through groups** | Created five departmental security groups and verified 52 total memberships. Used group membership to grant access in the HR file-share exercise. [Security groups](03-Security-Groups/README.md) |
-| **Test that permissions work** | Configured both NTFS folder permissions and SMB share permissions. The HR test user could create, edit, and delete a file. The Finance test user was denied access to the HR share. These results are from the original Lab 7 environment. [Authorization test results](04-Access-Control/README.md#access-validation-results) |
-| **Check recovery after a guided migration** | Booted a copy of the DC02 VM and verified that Active Directory reported 52 employee accounts. Full system-state restoration and current employee permission retesting are deferred. [DC02 migration and recovery](05-Migration-and-Recovery/README.md) |
+| [![HR employee authorized access test](04-Access-Control/screenshots/04-HR-Positive-Access-Test.png)](04-Access-Control/screenshots/04-HR-Positive-Access-Test.png) | [![Finance employee denied access to the HR share](04-Access-Control/screenshots/05-Finance-Negative-Access-Test.png)](04-Access-Control/screenshots/05-Finance-Negative-Access-Test.png) |
+
+These screenshots show the original Lab 7 tests. [Read the full access-control lab](04-Access-Control/README.md) for the permission settings, test steps, and troubleshooting.
+
+## Active Directory and user provisioning
+
+I built the `novex.local` domain, organized **52 fictional employee accounts across five departmental OUs**, and verified membership in five departmental security groups. I used PowerShell to verify the domain and individual account attributes. [Read the provisioning lab](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Review group membership evidence](03-Security-Groups/README.md#lab-evidence)
+
+## Guided DC02 recovery
+
+I booted a copy of the DC02 VM and verified that Active Directory reported 52 employee accounts. Full system-state restoration and employee permission retesting in the current DC02 environment are deferred. [Read the recovery write-up](05-Migration-and-Recovery/README.md)
 
 ## Lab directory
 
