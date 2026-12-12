@@ -1,10 +1,46 @@
 # Novex Enterprise IAM Lab
 
-Hands-on Active Directory and access management training in a Windows Server 2022 lab for a fictional company.
+## Professional introduction
 
-[Browse the lab directory](#lab-directory) · [View all 19 screenshots](#lab-screenshot-gallery)
+Novex is a fictional enterprise lab for practicing identity and access management on Windows Server 2022. The portfolio documents how I provisioned directory identities, organized access by department, and tested whether permissions allowed the intended work and denied unauthorized access.
 
-## Case study: Protecting the HR file share
+[Architecture](#enterprise-architecture-gallery) · [Practical competencies](#practical-iam-competencies) · [Case studies](#featured-case-studies) · [Lab directory](#lab-directory) · [All 19 screenshots](#practical-evidence-gallery)
+
+## Enterprise Architecture Gallery
+
+[![Novex Enterprise IAM master architecture](architecture/diagrams/enterprise-iam.svg)](architecture/pages/enterprise-iam.md)
+
+| Architecture view | Documentation |
+| --- | --- |
+| Enterprise IAM Architecture | [Technology ecosystem](architecture/pages/enterprise-iam.md) |
+| Employee Lifecycle Architecture | [Proposed Joiner, Mover and Leaver](architecture/pages/employee-lifecycle.md) |
+| Infrastructure and Network Architecture | [VMware and private access](architecture/pages/infrastructure-network.md) |
+| Identity and Access Architecture | [Governance and access boundaries](architecture/pages/identity-access.md) |
+| Endpoint and Device Architecture | [Endpoint readiness](architecture/pages/endpoints-devices.md) |
+| IAM Service Desk Operations | [Fictional incidents and workflows](architecture/pages/service-desk.md) |
+| Authentication and Federation | [Protocol training scope](architecture/pages/authentication-federation.md) |
+
+[Gallery index](architecture/README.md) · [Architecture reference PDF](architecture/Novex-Architecture-Reference.pdf)
+
+Architecture documentation distinguishes accepted infrastructure from planned implementation. Use the [practical evidence guide](architecture/Portfolio-Evidence.md) to document completed work under existing lab numbers.
+
+## Practical IAM competencies
+
+### Demonstrated in practical labs
+
+- **Active Directory and PowerShell.** Configured AD DS and used PowerShell to verify the domain and individual account attributes.
+- **User provisioning and group-based access.** Organized **52 fictional employee accounts across five departmental OUs** and verified membership in five departmental security groups. [Provisioning evidence](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Group verification](03-Security-Groups/README.md#lab-evidence)
+- **NTFS and SMB authorization testing.** Configured departmental file access and verified both allowed and denied outcomes with separate lab accounts. See the featured case study below.
+
+These results are supported by lab observations and screenshots. No separate independent assessment is claimed.
+
+### Guided recovery exercise
+
+I booted a copy of the domain controller VM and verified that Active Directory reported 52 employee accounts. Full system-state restoration and employee permission retesting in the current environment are deferred. [Read the recovery write-up](05-Migration-and-Recovery/README.md)
+
+## Featured case studies
+
+### Protecting the HR file share
 
 I configured NTFS and SMB permissions to give HR employees access to their department’s share. I tested the policy using two lab accounts to verify that authorized access worked and cross-department access was blocked.
 
@@ -19,13 +55,13 @@ I configured NTFS and SMB permissions to give HR employees access to their depar
 
 These screenshots show the original Lab 7 tests. [Read the full access-control lab](04-Access-Control/README.md) for the permission settings, test steps, and troubleshooting.
 
-## Active Directory and user provisioning
+## Employee lifecycle management
 
-I built the lab domain, organized **52 fictional employee accounts across five departmental OUs**, and verified membership in five departmental security groups. I used PowerShell to verify the domain and individual account attributes. [Read the provisioning lab](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Review group membership evidence](03-Security-Groups/README.md#lab-evidence)
+**Planned.** The [lifecycle architecture](architecture/pages/employee-lifecycle.md) maps future Joiner, Mover and Leaver exercises. Future evidence will document what was provisioned, changed or removed and how the outcome was verified.
 
-## Guided domain controller recovery
+## IAM service desk operations
 
-I booted a copy of the domain controller VM and verified that Active Directory reported 52 employee accounts. Full system-state restoration and employee permission retesting in the current environment are deferred. [Read the recovery write-up](05-Migration-and-Recovery/README.md)
+**Planned.** The [service desk architecture](architecture/pages/service-desk.md) outlines fictional incident and request scenarios. Future case notes will separate the initial symptom, investigation, resolution and verification from the prepared scenario.
 
 ## Lab directory
 
@@ -41,7 +77,7 @@ I booted a copy of the domain controller VM and verified that Active Directory r
 | [Lab 7 · NTFS and SMB access control](04-Access-Control/README.md) | Share and file permissions with historical allow and deny tests |
 | [Guided domain controller migration and recovery](05-Migration-and-Recovery/README.md) | Current environment, copied VM boot check, and deferred validation |
 
-## Current lab environment
+### Lab environment
 
 | Component | Configuration |
 | --- | --- |
@@ -50,9 +86,9 @@ I booted a copy of the domain controller VM and verified that Active Directory r
 | VMware network | Private lab network |
 | Employee accounts | 52 fictional users across five departmental OUs |
 
-The guided recovery exercise verified that a copied domain controller VM boots and that Active Directory reports 52 employee accounts. Full system-state restoration and employee permission retesting on the current environment are deferred. Earlier lab pages and screenshots record the environment and results from their original exercises.
+<a name="lab-screenshot-gallery"></a>
 
-## Lab screenshot gallery
+## Practical evidence gallery
 
 Expand a section to view its screenshots.
 
@@ -108,22 +144,3 @@ Expand a section to view its screenshots.
 ![Finance Negative Access Test](04-Access-Control/screenshots/05-Finance-Negative-Access-Test.png)
 
 </details>
-
-
-## Novex Enterprise IAM Architecture Gallery
-
-[![Novex Enterprise IAM master architecture](architecture/diagrams/enterprise-iam.svg)](architecture/pages/enterprise-iam.md)
-
-| Architecture view | Documentation |
-| --- | --- |
-| Enterprise IAM Architecture | [Technology ecosystem](architecture/pages/enterprise-iam.md) |
-| Employee Lifecycle Architecture | [Proposed Joiner, Mover and Leaver](architecture/pages/employee-lifecycle.md) |
-| Infrastructure and Network Architecture | [VMware and private access](architecture/pages/infrastructure-network.md) |
-| Identity and Access Architecture | [Governance and access boundaries](architecture/pages/identity-access.md) |
-| Endpoint and Device Architecture | [Endpoint readiness](architecture/pages/endpoints-devices.md) |
-| IAM Service Desk Operations | [Fictional incidents and workflows](architecture/pages/service-desk.md) |
-| Authentication and Federation | [Protocol training scope](architecture/pages/authentication-federation.md) |
-
-[Gallery index](architecture/README.md) · [Architecture reference PDF](architecture/Novex-Architecture-Reference.pdf)
-
-Architecture documentation distinguishes accepted infrastructure from planned implementation. Use the [practical evidence guide](architecture/Portfolio-Evidence.md) to document completed work under existing lab numbers.
