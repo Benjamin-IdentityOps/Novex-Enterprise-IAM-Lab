@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="service-desk" name="IAM Service Desk Operations">
+    <mxGraphModel grid="1" page="1" pageWidth="1040" pageHeight="620">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="IAM Service Desk Operations" style="rounded=1;html=1;fillColor=#09253e;strokeColor=none;fontColor=#ffffff;fontSize=25;fontStyle=1;align=left;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="12" width="996" height="68" />
+        </mxCell>
+        <mxCell id="lane0" value="PEOPLE &amp; VERIFIED TOOLS" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="95" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane1" value="PROPOSED SERVICE DESK WORKFLOW" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="260" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane2" value="PRACTICE SCENARIO TARGETS" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="425" width="996" height="134" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;Operational employees&lt;/b&gt;&lt;br&gt;Six verified AD case identities&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n2" value="&lt;b&gt;Service Desk Challenge&lt;/b&gt;&lt;br&gt;30 scenarios · offline SQLite&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n3" value="&lt;b&gt;GLPI&lt;/b&gt;&lt;br&gt;Private platform · staged asset CSVs&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n4" value="&lt;b&gt;Triage &amp;amp; classify&lt;/b&gt;&lt;br&gt;Incident vs request · impact&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n5" value="&lt;b&gt;Investigate &amp;amp; approve&lt;/b&gt;&lt;br&gt;Proof of identity · owner consent&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n6" value="&lt;b&gt;Verify &amp;amp; close&lt;/b&gt;&lt;br&gt;Evidence · redaction · control test&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n7" value="&lt;b&gt;AD &amp;amp; Windows LAPS&lt;/b&gt;&lt;br&gt;Password and support exercises&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n8" value="&lt;b&gt;Authentik &amp;amp; application access&lt;/b&gt;&lt;br&gt;MFA, SSO and access exercises&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n9" value="&lt;b&gt;JumpServer&lt;/b&gt;&lt;br&gt;Privileged session exercise&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="e1" value="Fictional intake" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n1" target="n4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Synthetic practice" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n2" target="n5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Future ticket workflow" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n3" target="n6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n5" target="n6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Troubleshoot access" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n5" target="n8">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="foot" value="Fictional scenarios · Password reset, account lockout, permissions, MFA, privileged access and application requests." style="text;html=1;align=left;fontColor=#355873;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="34" y="579" width="972" height="33" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

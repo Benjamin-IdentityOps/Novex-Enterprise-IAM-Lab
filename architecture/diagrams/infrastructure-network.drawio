@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="infrastructure-network" name="Infrastructure &amp; Network Architecture">
+    <mxGraphModel grid="1" page="1" pageWidth="1040" pageHeight="620">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="Infrastructure &amp;amp; Network Architecture" style="rounded=1;html=1;fillColor=#09253e;strokeColor=none;fontColor=#ffffff;fontSize=25;fontStyle=1;align=left;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="12" width="996" height="68" />
+        </mxCell>
+        <mxCell id="lane0" value="HOST TRUST BOUNDARY" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="95" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane1" value="REGISTERED APPLICATION GUESTS" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="260" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane2" value="DIRECTORY, CLIENT &amp; SIMULATOR" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="425" width="996" height="134" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;Windows 11 Pro host&lt;/b&gt;&lt;br&gt;VMware Workstation&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n2" value="&lt;b&gt;Novex Launcher&lt;/b&gt;&lt;br&gt;Private browser entry&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n3" value="&lt;b&gt;Private management&lt;/b&gt;&lt;br&gt;Authenticated private access&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n4" value="&lt;b&gt;Identity services VM&lt;/b&gt;&lt;br&gt;midPoint · Authentik · OpenLDAP&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n5" value="&lt;b&gt;Application services VM&lt;/b&gt;&lt;br&gt;Horilla · GLPI · Nextcloud · Grafana&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n6" value="&lt;b&gt;On-demand PAM VM&lt;/b&gt;&lt;br&gt;JumpServer · start on demand&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n7" value="&lt;b&gt;Directory services VM&lt;/b&gt;&lt;br&gt;Active Directory and DNS roles&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n8" value="&lt;b&gt;Existing Windows client&lt;/b&gt;&lt;br&gt;Windows 10 Pro endpoint&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n9" value="&lt;b&gt;PowerShell training VM&lt;/b&gt;&lt;br&gt;PowerShell simulator preserved&lt;br&gt;&lt;font color='#a26508'&gt;Partially verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4d9;strokeColor=#a26508;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="e1" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Private access" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n3" target="n6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="Private access" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n2" target="n5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="VM hosting" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n1" target="n4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="foot" value="Guest cards show placement. The preserved directory, client and simulator stay out of the app ingress path." style="text;html=1;align=left;fontColor=#355873;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="34" y="579" width="972" height="33" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

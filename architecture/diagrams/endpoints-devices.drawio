@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="endpoints-devices" name="Endpoint &amp; Device Architecture">
+    <mxGraphModel grid="1" page="1" pageWidth="1040" pageHeight="620">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="Endpoint &amp;amp; Device Architecture" style="rounded=1;html=1;fillColor=#09253e;strokeColor=none;fontColor=#ffffff;fontSize=25;fontStyle=1;align=left;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="12" width="996" height="68" />
+        </mxCell>
+        <mxCell id="lane0" value="EXISTING GUEST &amp; BASELINE GATES" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="95" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane1" value="PROPOSED AND SIMULATED ASSETS" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="260" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane2" value="FUTURE MANAGEMENT" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="425" width="996" height="134" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;Existing Windows client&lt;/b&gt;&lt;br&gt;Windows 10 Pro · build 19045&lt;br&gt;&lt;font color='#16835e'&gt;Deployed and verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#16835e;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n2" value="&lt;b&gt;Activation &amp;amp; Secure Boot&lt;/b&gt;&lt;br&gt;Inactive · Secure Boot off&lt;br&gt;&lt;font color='#b33c42'&gt;Blocked or remediation needed&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fcecef;strokeColor=#b33c42;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n3" value="&lt;b&gt;TPM evidence&lt;/b&gt;&lt;br&gt;No TPM enumerated&lt;br&gt;&lt;font color='#b33c42'&gt;Blocked or remediation needed&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fcecef;strokeColor=#b33c42;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n4" value="&lt;b&gt;Proposed laptop&lt;/b&gt;&lt;br&gt;Proposed asset mapping&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n5" value="&lt;b&gt;Admin &amp;amp; shared devices&lt;/b&gt;&lt;br&gt;Inventory-only assignments&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n6" value="&lt;b&gt;Mobile assets&lt;/b&gt;&lt;br&gt;Android/iPhone simulation&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n7" value="&lt;b&gt;Windows LAPS&lt;/b&gt;&lt;br&gt;Readiness assessment only&lt;br&gt;&lt;font color='#a26508'&gt;Partially verified&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4d9;strokeColor=#a26508;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n8" value="&lt;b&gt;Secondary endpoint · Emulator&lt;/b&gt;&lt;br&gt;Secondary endpoint · emulator&lt;br&gt;&lt;font color='#687988'&gt;Deferred or future&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#edf1f4;strokeColor=#687988;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n9" value="&lt;b&gt;Intune · Microsoft Entra ID&lt;/b&gt;&lt;br&gt;Eligibility and enrollment gated&lt;br&gt;&lt;font color='#687988'&gt;Deferred or future&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#edf1f4;strokeColor=#687988;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="e1" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#16835e;labelBackgroundColor=#e5f5ed;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Candidate reuse" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n1" target="n4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="Readiness dependency" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n4" target="n7">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="Future enrollment" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#687988;labelBackgroundColor=#edf1f4;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n6" target="n9">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="foot" value="Endpoint gating · Separate approved licensing, Secure Boot and TPM verification precede Windows 11 use." style="text;html=1;align=left;fontColor=#355873;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="34" y="579" width="972" height="33" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

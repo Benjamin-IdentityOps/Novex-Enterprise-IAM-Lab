@@ -21,11 +21,11 @@ These screenshots show the original Lab 7 tests. [Read the full access-control l
 
 ## Active Directory and user provisioning
 
-I built the `novex.local` domain, organized **52 fictional employee accounts across five departmental OUs**, and verified membership in five departmental security groups. I used PowerShell to verify the domain and individual account attributes. [Read the provisioning lab](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Review group membership evidence](03-Security-Groups/README.md#lab-evidence)
+I built the lab domain, organized **52 fictional employee accounts across five departmental OUs**, and verified membership in five departmental security groups. I used PowerShell to verify the domain and individual account attributes. [Read the provisioning lab](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Review group membership evidence](03-Security-Groups/README.md#lab-evidence)
 
-## Guided DC02 recovery
+## Guided domain controller recovery
 
-I booted a copy of the DC02 VM and verified that Active Directory reported 52 employee accounts. Full system-state restoration and employee permission retesting in the current DC02 environment are deferred. [Read the recovery write-up](05-Migration-and-Recovery/README.md)
+I booted a copy of the domain controller VM and verified that Active Directory reported 52 employee accounts. Full system-state restoration and employee permission retesting in the current environment are deferred. [Read the recovery write-up](05-Migration-and-Recovery/README.md)
 
 ## Lab directory
 
@@ -33,25 +33,24 @@ I booted a copy of the DC02 VM and verified that Active Directory reported 52 em
 
 | Lab | Work documented |
 | --- | --- |
-| [Lab 1 · Infrastructure setup](01-Infrastructure-Setup/README.md) | Windows Server installation, VMware networking, and initial DC01 configuration |
-| [Lab 2 · Active Directory Domain Services](02-Active-Directory/README.md) | AD DS installation, creation of the `novex.local` forest, and PowerShell domain verification |
+| [Lab 1 · Infrastructure setup](01-Infrastructure-Setup/README.md) | Windows Server installation, VMware networking, and initial domain controller configuration |
+| [Lab 2 · Active Directory Domain Services](02-Active-Directory/README.md) | AD DS installation, creation of the lab forest, and PowerShell domain verification |
 | [Lab 4 · Organizational unit design](02-Active-Directory/README.md#lab-4-active-directory-organizational-unit-structure) | Departmental OU hierarchy |
 | [Lab 5 · User provisioning](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) | Creating employee identities, setting attributes, and verifying accounts with PowerShell |
 | [Lab 6 · Security groups and RBAC](03-Security-Groups/README.md) | Five departmental security groups and membership verification |
 | [Lab 7 · NTFS and SMB access control](04-Access-Control/README.md) | Share and file permissions with historical allow and deny tests |
-| [Guided DC02 migration and recovery](05-Migration-and-Recovery/README.md) | Current environment, copied VM boot check, and deferred validation |
+| [Guided domain controller migration and recovery](05-Migration-and-Recovery/README.md) | Current environment, copied VM boot check, and deferred validation |
 
 ## Current lab environment
 
 | Component | Configuration |
 | --- | --- |
-| Domain controller | `IAM-DC02` |
-| Domain | `novex.local` |
-| Lab IPv4 address | `192.168.185.11` |
-| VMware network | `Novex-Recovery-LAN` |
+| Domain controller | Windows Server domain controller |
+| Domain | Isolated lab domain |
+| VMware network | Private lab network |
 | Employee accounts | 52 fictional users across five departmental OUs |
 
-The guided recovery exercise verified that a copied DC02 VM boots and that Active Directory reports 52 employee accounts. Full system-state restoration and employee permission retesting on the current DC02 environment are deferred. Earlier lab pages and screenshots record the environment and results from their original exercises.
+The guided recovery exercise verified that a copied domain controller VM boots and that Active Directory reports 52 employee accounts. Full system-state restoration and employee permission retesting on the current environment are deferred. Earlier lab pages and screenshots record the environment and results from their original exercises.
 
 ## Lab screenshot gallery
 
@@ -66,7 +65,7 @@ Expand a section to view its screenshots.
 
 ![Novex First Employee PowerShell Verification](02-Active-Directory/novex-first-user-powershell-verification.png.png)
 
-![Ethan Brooks PowerShell Verification](02-Active-Directory/Lab5-Ethan-Brooks-PowerShell-Verification.png)
+![Fictional employee PowerShell verification](02-Active-Directory/Lab5-Ethan-Brooks-PowerShell-Verification.png)
 
 ![HR Organizational Unit](02-Active-Directory/screenshots/01-HR-OU-Users.png.png)
 
@@ -109,3 +108,22 @@ Expand a section to view its screenshots.
 ![Finance Negative Access Test](04-Access-Control/screenshots/05-Finance-Negative-Access-Test.png)
 
 </details>
+
+
+## Novex Enterprise IAM Architecture Gallery
+
+[![Novex Enterprise IAM master architecture](architecture/diagrams/enterprise-iam.svg)](architecture/pages/enterprise-iam.md)
+
+| Architecture view | Documentation |
+| --- | --- |
+| Enterprise IAM Architecture | [Technology ecosystem](architecture/pages/enterprise-iam.md) |
+| Employee Lifecycle Architecture | [Proposed Joiner, Mover and Leaver](architecture/pages/employee-lifecycle.md) |
+| Infrastructure and Network Architecture | [VMware and private access](architecture/pages/infrastructure-network.md) |
+| Identity and Access Architecture | [Governance and access boundaries](architecture/pages/identity-access.md) |
+| Endpoint and Device Architecture | [Endpoint readiness](architecture/pages/endpoints-devices.md) |
+| IAM Service Desk Operations | [Fictional incidents and workflows](architecture/pages/service-desk.md) |
+| Authentication and Federation | [Protocol training scope](architecture/pages/authentication-federation.md) |
+
+[Gallery index](architecture/README.md) · [Architecture reference PDF](architecture/Novex-Architecture-Reference.pdf)
+
+Architecture documentation distinguishes accepted infrastructure from planned implementation. Use the [practical evidence guide](architecture/Portfolio-Evidence.md) to document completed work under existing lab numbers.

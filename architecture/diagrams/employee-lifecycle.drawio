@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="employee-lifecycle" name="Employee Lifecycle Architecture">
+    <mxGraphModel grid="1" page="1" pageWidth="1040" pageHeight="620">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="Employee Lifecycle Architecture" style="rounded=1;html=1;fillColor=#09253e;strokeColor=none;fontColor=#ffffff;fontSize=25;fontStyle=1;align=left;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="12" width="996" height="68" />
+        </mxCell>
+        <mxCell id="lane0" value="JOINER · AUTHORIZE, CREATE, EQUIP" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="95" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane1" value="MOVER · REVIEW AND CHANGE" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="260" width="996" height="134" />
+        </mxCell>
+        <mxCell id="lane2" value="LEAVER · REVOKE AND RECOVER" style="rounded=1;html=1;fillColor=#ebf2f8;strokeColor=#dbe6ef;fontColor=#355873;fontStyle=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="22" y="425" width="996" height="134" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;01  Pre-board &amp;amp; register&lt;/b&gt;&lt;br&gt;GLPI intake · Horilla hire record&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n2" value="&lt;b&gt;02  Create identity&lt;/b&gt;&lt;br&gt;midPoint · AD or OpenLDAP&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n3" value="&lt;b&gt;03  Equip &amp;amp; grant access&lt;/b&gt;&lt;br&gt;GLPI · Authentik · app owners&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="131" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n4" value="&lt;b&gt;06  Review access&lt;/b&gt;&lt;br&gt;Mid-cycle and transfer review&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n5" value="&lt;b&gt;05  Transfer department&lt;/b&gt;&lt;br&gt;Horilla event · role deltas&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n6" value="&lt;b&gt;04  Daily support&lt;/b&gt;&lt;br&gt;GLPI · practice incidents&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="296" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n7" value="&lt;b&gt;07  Confirm exit&lt;/b&gt;&lt;br&gt;HR effective date · owner handoff&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n8" value="&lt;b&gt;08  Revoke &amp;amp; verify&lt;/b&gt;&lt;br&gt;Directory · apps · factors · sessions&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="n9" value="&lt;b&gt;09  Recover equipment&lt;/b&gt;&lt;br&gt;GLPI return and audit evidence&lt;br&gt;&lt;font color='#7650b3'&gt;Approved, pending implementation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1ebfa;strokeColor=#7650b3;fontColor=#16344b;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="718" y="461" width="282" height="88" />
+        </mxCell>
+        <mxCell id="e1" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Access in use" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n3" target="n6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="n6" target="n5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="n5" target="n4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="HR exit decision" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=0.8865;exitY=1;entryX=0.8865;entryY=0;" edge="1" parent="1" source="n4" target="n7">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n7" target="n8">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="" style="html=1;endArrow=block;strokeWidth=2;strokeColor=#7650b3;labelBackgroundColor=#f1ebfa;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="n8" target="n9">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="foot" value="Fictional Finance Analyst. Follow the numbered milestones. All stages are proposed." style="text;html=1;align=left;fontColor=#355873;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="34" y="579" width="972" height="33" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
