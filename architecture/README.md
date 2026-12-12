@@ -2,7 +2,7 @@
 
 [Open the local gallery](index.html) · [Combined architecture reference](Novex-Architecture-Reference.pdf)
 
-This local review package contains seven architecture views. For a GitHub Markdown preview, open a documentation page below. Each page links to its scalable SVG, high-resolution PNG and editable Draw.io file.
+I am a cybersecurity student learning IAM through hands-on practice. This gallery shows the lab I learn in, the tools already set up and the exercises I plan to try. For a GitHub Markdown preview, open a documentation page below. Each page links to its scalable SVG, high-resolution PNG and editable Draw.io file.
 
 | Architecture view | Scope |
 | --- | --- |
@@ -16,6 +16,6 @@ This local review package contains seven architecture views. For a GitHub Markdo
 
 [Evidence and implementation status](Evidence.md) · [Maintenance and recovery](Maintenance.md)
 
-Infrastructure was prepared with AI assistance. The gallery records infrastructure evidence and proposed exercises. Learner assessment results belong in separate, instructor-approved practical evidence.
+Infrastructure preparation included AI assistance. The diagrams show the lab setup and planned exercises. My completed work and results are documented in the lab notes.
 
-Use the [practical evidence guide](Portfolio-Evidence.md) for future entries under the existing portfolio lab numbers.
+I use the [practical evidence guide](Portfolio-Evidence.md) to document new work under the existing lab numbers.

@@ -96,7 +96,7 @@ try {
     await loaded(from);
     await run("document.querySelectorAll('.sidebar nav a')["+i+"].click(); true");
     await loaded(link);
-    assert(await run("document.querySelectorAll('.export a').length === 4 && document.querySelector('.edition b').textContent === 'ENTERPRISE IAM LAB' && document.querySelector('.edition span').textContent === 'Identity & Access Management Portfolio'"));
+    assert(await run("document.querySelectorAll('.export a').length === 4 && document.querySelector('.edition b').textContent === 'ENTERPRISE IAM LAB' && document.querySelector('.edition span').textContent === 'Cybersecurity Student · Learning IAM'"));
   }
   await viewport(390,900);
   await go("index.html");

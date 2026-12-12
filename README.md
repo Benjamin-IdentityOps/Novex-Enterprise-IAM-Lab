@@ -1,8 +1,12 @@
 # Novex Enterprise IAM Lab
 
-## Professional introduction
+## Introduction
 
-Novex is a fictional enterprise lab for practicing identity and access management on Windows Server 2022. The portfolio documents how I provisioned directory identities, organized access by department, and tested whether permissions allowed the intended work and denied unauthorized access.
+I am a cybersecurity student learning Identity and Access Management (IAM) through hands-on practice.
+
+Novex Enterprise IAM Lab is a fictional enterprise environment where I explore IAM technologies, practice real-world scenarios, document my configurations, troubleshoot problems and develop my technical skills.
+
+This repository documents my learning journey, completed labs and ongoing projects.
 
 [Architecture](#enterprise-architecture-gallery) · [Practical competencies](#practical-iam-competencies) · [Case studies](#featured-case-studies) · [Lab directory](#lab-directory) · [All 19 screenshots](#practical-evidence-gallery)
 
@@ -22,17 +26,17 @@ Novex is a fictional enterprise lab for practicing identity and access managemen
 
 [Gallery index](architecture/README.md) · [Architecture reference PDF](architecture/Novex-Architecture-Reference.pdf)
 
-Architecture documentation distinguishes accepted infrastructure from planned implementation. Use the [practical evidence guide](architecture/Portfolio-Evidence.md) to document completed work under existing lab numbers.
+The gallery shows the lab setup and what I plan to practice next. Completed exercises and their evidence are listed below. Use the [practical evidence guide](architecture/Portfolio-Evidence.md) to document completed work under existing lab numbers.
 
 ## Practical IAM competencies
 
-### Demonstrated in practical labs
+### Completed hands-on exercises
 
 - **Active Directory and PowerShell.** Configured AD DS and used PowerShell to verify the domain and individual account attributes.
 - **User provisioning and group-based access.** Organized **52 fictional employee accounts across five departmental OUs** and verified membership in five departmental security groups. [Provisioning evidence](02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Group verification](03-Security-Groups/README.md#lab-evidence)
 - **NTFS and SMB authorization testing.** Configured departmental file access and verified both allowed and denied outcomes with separate lab accounts. See the featured case study below.
 
-These results are supported by lab observations and screenshots. No separate independent assessment is claimed.
+The linked lab notes and screenshots show what I tested and observed.
 
 ### Guided recovery exercise
 
