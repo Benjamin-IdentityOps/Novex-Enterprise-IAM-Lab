@@ -1,5 +1,7 @@
 # Lab 6 — Active Directory Security Groups
 
+Architecture Gallery · [02 — Employee Lifecycle](../architecture/pages/employee-lifecycle.md) · [04 — Identity & Access Management](../architecture/pages/identity-access.md)
+
 ## Project Overview
 
 This lab documents the creation and management of five departmental Global Security Groups in the Novex Enterprise IAM environment.

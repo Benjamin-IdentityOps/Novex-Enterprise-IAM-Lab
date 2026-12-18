@@ -1,5 +1,7 @@
 # Lab 01 — Infrastructure Setup
 
+Architecture Gallery · [03 — Infrastructure & Network](../architecture/pages/infrastructure-network.md)
+
 ## Objective
 
 Build the virtual infrastructure required for the

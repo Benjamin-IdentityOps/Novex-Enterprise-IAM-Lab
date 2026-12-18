@@ -20,6 +20,13 @@ Windows client domain sign-in and GLPI availability were verified. Windows LAPS 
 
 Practice GLPI device assignment and recovery. Intune and Entra device workflows depend on eligibility.
 
-## Related practical documentation and verified evidence
+## Related Practical Documentation
 
-[Directory and client context](../../05-Migration-and-Recovery/README.md) · [Implementation status](../Evidence.md)
+- [Current domain client and directory configuration](../../05-Migration-and-Recovery/README.md#current-environment)
+- [Historical Windows client configuration](../../04-Access-Control/README.md#lab-environment)
+- [Client network and DNS troubleshooting](../../04-Access-Control/README.md#guided-troubleshooting-and-learning-experience)
+- [Historical Windows client domain authentication results](../../04-Access-Control/README.md#access-validation-results)
+- [Active Directory domain verification screenshot](../../02-Active-Directory/README.md#active-directory-domain-verification)
+- [Guided domain controller recovery validation](../../05-Migration-and-Recovery/README.md#recovery-validation)
+
+GLPI device assignment and recovery workflows remain planned.

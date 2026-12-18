@@ -1,5 +1,7 @@
 # Guided domain controller migration and recovery
 
+Architecture Gallery · [03 — Infrastructure & Network](../architecture/pages/infrastructure-network.md) · [05 — Endpoint & Device Management](../architecture/pages/endpoints-devices.md) · [07 — Authentication & Federation](../architecture/pages/authentication-federation.md)
+
 [Back to the lab directory](../README.md#lab-directory)
 
 The guided exercise brought the `novex.local` lab forward from the original `IAM-DC01` environment to `IAM-DC02` and checked whether a copied DC02 VM could boot and return the expected Active Directory employee count.

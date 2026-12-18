@@ -1,5 +1,7 @@
 # Lab 7 – Screenshot Evidence
 
+Architecture Gallery · [04 — Identity & Access Management](../../architecture/pages/identity-access.md) · [06 — Service Desk Operations](../../architecture/pages/service-desk.md)
+
 This directory contains screenshot evidence collected
 during the guided implementation and validation of
 group-based resource access control.

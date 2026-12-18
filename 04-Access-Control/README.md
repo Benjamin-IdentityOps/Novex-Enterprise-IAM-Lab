@@ -1,5 +1,7 @@
 # Lab 7 – Access Control and Resource Permissions
 
+Architecture Gallery · [04 — Identity & Access Management](../architecture/pages/identity-access.md) · [05 — Endpoint & Device Management](../architecture/pages/endpoints-devices.md) · [06 — Service Desk Operations](../architecture/pages/service-desk.md) · [07 — Authentication & Federation](../architecture/pages/authentication-federation.md)
+
 ## Project Overview
 
 This lab demonstrates the implementation and validation of

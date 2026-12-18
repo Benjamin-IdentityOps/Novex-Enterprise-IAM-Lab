@@ -44,6 +44,15 @@ The lab has a verified Active Directory foundation, documented departmental grou
 
 HR-driven provisioning, workforce federation, identity governance, service desk and privileged access workflows are planned. Okta and SailPoint are planned commercial technology exposure.
 
-### Related practical documentation and verified evidence
+### Related Practical Documentation
 
-[Active Directory](../02-Active-Directory/README.md) · [Security groups](../03-Security-Groups/README.md) · [Access control](../04-Access-Control/README.md) · [Implementation status](Evidence.md)
+- [Lab 1 · Infrastructure setup and verification](../01-Infrastructure-Setup/README.md#completed-tasks)
+- [Lab 2 · AD DS installation, domain creation and verification](../02-Active-Directory/README.md#implementation)
+- [Lab 4 · Active Directory organizational units](../02-Active-Directory/README.md#lab-4-active-directory-organizational-unit-structure)
+- [Lab 5 · AD user provisioning](../02-Active-Directory/README.md#lab-5-active-directory-user-provisioning)
+- [Lab 5 · PowerShell account provisioning and verification](../02-Active-Directory/README.md#lab-5-active-directory-user-provisioning-with-powershell)
+- [Lab 6 · Departmental security groups and membership evidence](../03-Security-Groups/README.md#lab-evidence)
+- [Lab 7 · Group-based access control and authorization testing](../04-Access-Control/README.md#access-control-architecture)
+- [Guided domain controller migration and recovery](../05-Migration-and-Recovery/README.md#recovery-validation)
+- [All 19 historical lab screenshots](../README.md#practical-evidence-gallery)
+- [Architecture implementation evidence register](Evidence.md#novex-architecture-implementation-status)

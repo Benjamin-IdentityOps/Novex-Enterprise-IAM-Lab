@@ -20,6 +20,11 @@ Authentik service availability and the isolated Auth0 lab were verified within t
 
 Connect Authentik to Nextcloud and Grafana, test MFA and access outcomes, and explore Okta as planned commercial technology exposure. Microsoft Entra ID exposure is also planned.
 
-## Related practical documentation and verified evidence
+## Related Practical Documentation
 
-[Implementation status and evidence scope](../Evidence.md)
+- [AD DS domain verification screenshot](../../02-Active-Directory/README.md#active-directory-domain-verification)
+- [Current directory and domain client connectivity](../../05-Migration-and-Recovery/README.md#current-environment)
+- [Historical Windows domain authentication results](../../04-Access-Control/README.md#access-validation-results)
+- [Isolated Auth0 validation scope in the implementation register](../Evidence.md#novex-architecture-implementation-status)
+
+The repository records the isolated Auth0 validation in its evidence register. Workforce federation remains planned.

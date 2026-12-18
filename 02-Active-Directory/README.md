@@ -1,5 +1,7 @@
 # Lab 02 — Active Directory Domain Services
 
+Architecture Gallery · [01 — Enterprise IAM Architecture](../architecture/pages/enterprise-iam.md) · [02 — Employee Lifecycle](../architecture/pages/employee-lifecycle.md) · [03 — Infrastructure & Network](../architecture/pages/infrastructure-network.md) · [04 — Identity & Access Management](../architecture/pages/identity-access.md) · [07 — Authentication & Federation](../architecture/pages/authentication-federation.md)
+
 ## Objective
 
 Deploy Active Directory Domain Services (AD DS) on Windows Server 2022 to establish a centralized identity management environment for the fictional Novex organization.

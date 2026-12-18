@@ -20,6 +20,13 @@ The reviewed environment shows IAM-DC02 and a verified domain sign-in from IAM-C
 
 Use the infrastructure to validate provisioning and federation paths as their integrations are configured.
 
-## Related practical documentation and verified evidence
+## Related Practical Documentation
 
-[Directory migration and recovery](../../05-Migration-and-Recovery/README.md) · [Implementation status](../Evidence.md)
+- [Lab 1 · Infrastructure setup](../../01-Infrastructure-Setup/README.md#completed-tasks)
+- [Lab 1 · Original domain controller configuration](../../01-Infrastructure-Setup/README.md#configuration)
+- [Lab 2 · AD DS installation](../../02-Active-Directory/README.md#1-installed-active-directory-domain-services)
+- [Lab 2 · Domain creation](../../02-Active-Directory/README.md#2-created-the-novex-domain)
+- [Lab 2 · Domain verification screenshot](../../02-Active-Directory/README.md#active-directory-domain-verification)
+- [DC02 migration and current configuration](../../05-Migration-and-Recovery/README.md#current-environment)
+- [Guided recovery validation](../../05-Migration-and-Recovery/README.md#recovery-validation)
+- [Historical Windows client domain authentication results](../../04-Access-Control/README.md#access-validation-results)

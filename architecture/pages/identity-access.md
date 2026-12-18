@@ -20,6 +20,16 @@ AD departmental groups are verified. The Finance share settings reflect guided c
 
 Validate midPoint provisioning, design and test role policies and access reviews, and explore SailPoint as planned commercial technology exposure.
 
-## Related practical documentation and verified evidence
+## Related Practical Documentation
 
-[Departmental groups](../../03-Security-Groups/README.md) · [NTFS and SMB authorization tests](../../04-Access-Control/README.md)
+- [Organizational unit administration and screenshots](../../02-Active-Directory/README.md#lab-4-active-directory-organizational-unit-structure)
+- [Active Directory user provisioning](../../02-Active-Directory/README.md#lab-5-active-directory-user-provisioning)
+- [PowerShell account verification](../../02-Active-Directory/README.md#step-6-verify-account-information)
+- [PowerShell verification screenshot](../../02-Active-Directory/README.md#lab-evidence)
+- [Departmental groups and membership evidence](../../03-Security-Groups/README.md#lab-evidence)
+- [Group-based access control design](../../04-Access-Control/README.md#access-control-architecture)
+- [NTFS permissions](../../04-Access-Control/README.md#ntfs-permissions)
+- [SMB share permissions](../../04-Access-Control/README.md#smb-share-permissions)
+- [Authorized HR access test](../../04-Access-Control/README.md#positive-authorization-testing)
+- [Unauthorized Finance access test](../../04-Access-Control/README.md#negative-authorization-testing)
+- [Permissions and allow/deny screenshots](../../04-Access-Control/README.md#lab-evidence)

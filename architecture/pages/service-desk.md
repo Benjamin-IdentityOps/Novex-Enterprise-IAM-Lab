@@ -20,6 +20,10 @@ GLPI service availability and the fictional directory records shown were verifie
 
 Practice password resets, lockouts, access requests, permission incidents, SSO and MFA troubleshooting, and privileged access requests.
 
-## Related practical documentation and verified evidence
+## Related Practical Documentation
 
-[Directory account evidence](../../02-Active-Directory/README.md#lab-5-active-directory-user-provisioning) · [Access troubleshooting and tests](../../04-Access-Control/README.md)
+- [AD account administration and provisioning](../../02-Active-Directory/README.md#lab-5-active-directory-user-provisioning)
+- [PowerShell account verification and screenshot](../../02-Active-Directory/README.md#lab-evidence)
+- [Guided account, authentication and access troubleshooting](../../04-Access-Control/README.md#guided-troubleshooting-and-learning-experience)
+- [Post-remediation authentication and authorization results](../../04-Access-Control/README.md#access-validation-results)
+- [Access test screenshots](../../04-Access-Control/README.md#lab-evidence)
