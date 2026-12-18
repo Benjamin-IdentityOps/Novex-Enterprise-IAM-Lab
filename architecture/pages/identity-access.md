@@ -1,42 +1,25 @@
-# Identity & Access Architecture
+# 04 — Identity & Access Management
 
-[01 Enterprise IAM](enterprise-iam.md) · [02 Employee Lifecycle](employee-lifecycle.md) · [03 Infrastructure & Network](infrastructure-network.md) · [04 Identity & Access](identity-access.md) · [05 Endpoint & Devices](endpoints-devices.md) · [06 Service Desk Operations](service-desk.md) · [07 Authentication & Federation](authentication-federation.md)
+[Architecture Gallery](../README.md) · [Repository home](../../README.md)
 
-Separate the verified presence of identity systems from planned approvals, provisioning and role enforcement.
+[![Identity & Access Management](../images/04-Identity-and-Access-Management.webp)](../images/04-Identity-and-Access-Management.webp)
 
-![Identity & Access Architecture](../diagrams/identity-access.svg)
+## Overview and purpose
 
-## Current state
+Connects access decisions, role and attribute policies, and enforcement in directories and applications.
 
-Horilla, GLPI, midPoint, Authentik, AD and OpenLDAP are present. Verified AD records do not establish end-to-end identity synchronization.
+## IAM skills and learning objectives
 
-## Target state
+Apply RBAC, understand ABAC, enforce least privilege and separate request, approval and implementation duties.
 
-Correlate authoritative records, implement least-privilege roles and exercise join, transfer, review and target-side leaver verification.
+## Current implementation progress
 
-Data quality · Employee ID and manager values unavailable. Directory placement and departmental attributes require reconciliation.
+AD departmental groups are verified. The Finance share settings reflect guided configuration. Historical HR allow and deny evidence shows the tested access boundaries.
 
-## Systems and status
+## Planned implementations
 
-| System or capability | Scope | Status |
-| --- | --- | --- |
-| Horilla | HR employee system | Deployed and verified |
-| GLPI | Requests and asset system | Deployed and verified |
-| Target ownership | Approver and entitlement design | Approved, pending implementation |
-| midPoint | Governance service | Deployed and verified |
-| Access decision | Scope · RBAC · review | Approved, pending implementation |
-| Authentik | IdP service | Deployed and verified |
-| Active Directory | Six cases read from live AD | Deployed and verified |
-| OpenLDAP | Existing isolated directory | Deployed and verified |
-| Application targets | Proposed scoped assignment | Approved, pending implementation |
+Validate midPoint provisioning, design and test role policies and access reviews, and explore SailPoint as planned commercial technology exposure.
 
-## Directional relationships
+## Related practical documentation and verified evidence
 
-- **Horilla → midPoint** — Lifecycle feed · Approved, pending implementation
-- **GLPI → Access decision** — Approved request · Approved, pending implementation
-- **Target ownership → Authentik** — Provider trust · Approved, pending implementation
-- **midPoint → Active Directory** — Provisioning exercise · Approved, pending implementation
-- **Access decision → OpenLDAP** — Directory role exercise · Approved, pending implementation
-- **Authentik → Application targets** — App access exercise · Approved, pending implementation
-
-[Editable Draw.io](../diagrams/identity-access.drawio) · [High-resolution PNG](../diagrams/identity-access.png) · [Evidence and status](../Evidence.md)
+[Departmental groups](../../03-Security-Groups/README.md) · [NTFS and SMB authorization tests](../../04-Access-Control/README.md)

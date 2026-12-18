@@ -1,40 +1,25 @@
-# Enterprise IAM Architecture
+# 01 — Enterprise IAM Architecture
 
-[01 Enterprise IAM](enterprise-iam.md) · [02 Employee Lifecycle](employee-lifecycle.md) · [03 Infrastructure & Network](infrastructure-network.md) · [04 Identity & Access](identity-access.md) · [05 Endpoint & Devices](endpoints-devices.md) · [06 Service Desk Operations](service-desk.md) · [07 Authentication & Federation](authentication-federation.md)
+[Architecture Gallery](../README.md) · [Repository home](../../README.md)
 
-How Novex separates its accepted IAM services from the workflows prepared for hands-on training.
+[![Enterprise IAM Architecture](../images/01-Enterprise-IAM-Architecture.webp)](../images/01-Enterprise-IAM-Architecture.webp)
 
-![Enterprise IAM Architecture](../diagrams/enterprise-iam.svg)
+## Overview and purpose
 
-## Current state
+Maps business systems, directories, governance, authentication and applications in the fictional enterprise.
 
-Seven private application routes were accepted, including JumpServer Community on its dedicated on-demand guest. OpenLDAP and Active Directory remain available as distinct directory systems. Bruno and the challenge generator are workstation-side tools.
+## IAM skills and learning objectives
 
-## Target state
+Identify authoritative sources, target directories and the boundaries between governance and authentication.
 
-Use Horilla lifecycle events, GLPI approval and midPoint governance in guided exercises. Authentik federation, role assignment and privileged onboarding remain future exercises.
+## Current implementation progress
 
-Accepted services are available for exercises. Dashed links mark future training integrations.
+Active Directory and the service availability shown in the diagram are verified within their respective scopes.
 
-## Systems and status
+## Planned implementations
 
-| System or capability | Scope | Status |
-| --- | --- | --- |
-| Horilla | HR system | Deployed and verified |
-| GLPI | Service desk & asset inventory | Deployed and verified |
-| Novex employees | Six operational AD cases | Deployed and verified |
-| midPoint | Governance platform | Deployed and verified |
-| Authentik | Identity provider platform | Deployed and verified |
-| Active Directory | Windows directory | Deployed and verified |
-| OpenLDAP | Directory service | Deployed and verified |
-| Nextcloud · Grafana | Private enterprise applications | Deployed and verified |
-| JumpServer · Bruno | On-demand PAM · local testing | Deployed and verified |
+Connect HR lifecycle events and approved requests to midPoint, test target provisioning and validate workforce federation. Okta and SailPoint are planned commercial technology exposure.
 
-## Directional relationships
+## Related practical documentation and verified evidence
 
-- **Horilla → midPoint** — HR-driven provisioning · Approved, pending implementation
-- **GLPI → Authentik** — Access approval handoff · Approved, pending implementation
-- **Novex employees → Active Directory** — Verified records · Deployed and verified
-- **Authentik → Nextcloud · Grafana** — App federation · Approved, pending implementation
-
-[Editable Draw.io](../diagrams/enterprise-iam.drawio) · [High-resolution PNG](../diagrams/enterprise-iam.png) · [Evidence and status](../Evidence.md)
+[Active Directory labs](../../02-Active-Directory/README.md) · [Implementation status](../Evidence.md)

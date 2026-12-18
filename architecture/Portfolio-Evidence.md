@@ -11,9 +11,8 @@ Extend the existing lab records using their assigned numbers and established loc
 | Security decision | Decision, relevant constraints, rationale and compensating controls |
 | Testing and troubleshooting | Expected versus observed, negative control, root cause, remediation and regression result |
 | PowerShell automation | Sanitized script, supported entry point, safe inputs and reproducible test output |
-| Competency milestone | Instructor-verified assessment outcome, evidence reference and whether the work was guided or independent |
 
-Keep draft, planned, guided and independently verified outcomes distinct. Infrastructure prepared with AI assistance belongs in architecture context. Claim a practical configuration or competency only when supported by actual learner evidence. Avoid public copies of instructor solutions or private training records.
+Keep draft, planned, guided and independently verified outcomes distinct. Infrastructure prepared with AI assistance belongs in architecture context. Claim a practical configuration or competency only when supported by actual learner evidence. Keep private learning records out of published evidence.
 
 ## Evidence entry template
 
@@ -23,7 +22,7 @@ Keep draft, planned, guided and independently verified outcomes distinct. Infras
 - Test conditions, expected result and observed result
 - Redacted screenshot or output with an evidence-specific caption
 - Troubleshooting, remediation and retest where applicable
-- Status and assessor evidence where applicable
+- Scope of verification and whether work was guided
 
 ## Public review
 

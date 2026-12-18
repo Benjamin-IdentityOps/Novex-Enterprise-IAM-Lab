@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I am a cybersecurity student learning Identity and Access Management (IAM) through hands-on practice.
+I am a cybersecurity student and aspiring IAM professional developing practical identity and access management skills.
 
 Novex Enterprise IAM Lab is a fictional enterprise environment where I explore IAM technologies, practice real-world scenarios, document my configurations, troubleshoot problems and develop my technical skills.
 
@@ -12,21 +12,33 @@ This repository documents my learning journey, completed labs and ongoing projec
 
 ## Enterprise Architecture Gallery
 
-[![Novex Enterprise IAM master architecture](architecture/diagrams/enterprise-iam.svg)](architecture/pages/enterprise-iam.md)
+[![Novex Enterprise Architecture Overview](architecture/images/00-Enterprise-Architecture-Overview.webp)](architecture/README.md)
 
-| Architecture view | Documentation |
-| --- | --- |
-| Enterprise IAM Architecture | [Technology ecosystem](architecture/pages/enterprise-iam.md) |
-| Employee Lifecycle Architecture | [Proposed Joiner, Mover and Leaver](architecture/pages/employee-lifecycle.md) |
-| Infrastructure and Network Architecture | [VMware and private access](architecture/pages/infrastructure-network.md) |
-| Identity and Access Architecture | [Governance and access boundaries](architecture/pages/identity-access.md) |
-| Endpoint and Device Architecture | [Endpoint readiness](architecture/pages/endpoints-devices.md) |
-| IAM Service Desk Operations | [Fictional incidents and workflows](architecture/pages/service-desk.md) |
-| Authentication and Federation | [Protocol training scope](architecture/pages/authentication-federation.md) |
+### About the Project
 
-[Gallery index](architecture/README.md) · [Architecture reference PDF](architecture/Novex-Architecture-Reference.pdf)
+The Novex Enterprise IAM Lab is a hands-on project designed to develop practical identity and access management skills within a simulated enterprise environment.
 
-The gallery shows the lab setup and what I plan to practice next. Completed exercises and their evidence are listed below. Use the [practical evidence guide](architecture/Portfolio-Evidence.md) to document completed work under existing lab numbers.
+The project focuses on Active Directory, Joiner–Mover–Leaver (JML) lifecycle management, HR-driven provisioning and deprovisioning, device lifecycle management, identity governance (IGA), RBAC, ABAC, SSO, MFA, PAM, access reviews, service desk operations, customer identity management (CIAM), identity automation and basic auditing.
+
+The project also includes planned exposure to commercial IAM technologies such as Okta, SailPoint and Microsoft Entra ID.
+
+### Explore the Architecture
+
+Select any of the seven architecture sections below to explore its purpose, implementation objectives, current progress and supporting technical documentation.
+
+The portfolio is progressively updated as practical implementations are completed and verified.
+
+- [01 — Enterprise IAM Architecture](architecture/pages/enterprise-iam.md)
+- [02 — Employee Lifecycle](architecture/pages/employee-lifecycle.md)
+- [03 — Infrastructure & Network](architecture/pages/infrastructure-network.md)
+- [04 — Identity & Access Management](architecture/pages/identity-access.md)
+- [05 — Endpoint & Device Management](architecture/pages/endpoints-devices.md)
+- [06 — Service Desk Operations](architecture/pages/service-desk.md)
+- [07 — Authentication & Federation](architecture/pages/authentication-federation.md)
+
+[Open the full gallery](architecture/README.md) · [Previous architecture versions](https://github.com/Benjamin-IdentityOps/Novex-Enterprise-IAM-Lab/tree/08fd130b08617839af0625ca728b0eb5b54aab97/architecture)
+
+The gallery distinguishes verified services and configurations, guided practice, and planned integrations. Service availability alone does not establish an end-to-end integration or independent competency.
 
 ## Practical IAM competencies
 
